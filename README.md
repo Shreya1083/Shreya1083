@@ -1,15 +1,18 @@
-# 👋 Hi, I'm Shreya Itagi
+# Hi, I'm Shreya Itagi 👋
 
-< h3 align="center">Computer Science Engineering Student | Aspiring Software Developer</ h3>
+<h3 align="center">Computer Science Engineering Student | Aspiring Software Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Exploring+AI+%26+Machine+Learning;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
 </p>
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=shreya1083&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=shreya1083\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-&#x20; \<img src="[https://img.shields.io/github/followers/shreya1083?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/shreya1083?label=Followers\&style=flat\&color=blue)" alt="GitHub Followers" />
-&#x20; \<img src="[https://img.shields.io/github/repos/shreya1083?label=Public%20Repositories&color=success](https://img.shields.io/github/repos/shreya1083?label=Public%20Repositories\&color=success)" alt="Public Repositories" />
-\</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Shreya1083&style=flat&color=blue" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Shreya1083?style=flat&color=blue&label=Followers" alt="GitHub Followers" />
+  <a href="https://github.com/Shreya1083?tab=repositories">
+    <img src="https://img.shields.io/badge/Public_Repositories-View-blue?logo=github" alt="Public Repositories" />
+  </a>
+</p>
 
 ---
 
@@ -60,40 +63,47 @@ A collaborative HR management project focused on simplifying employee management
 - Frontend and Backend Integration
 - Database Management
 
-## 🚀 Explore All Projects
+## 🚀 My Projects
 
-\<p align="center">   \<a href="[https://github.com/Shreya1083?tab=repositories](https://github.com/Shreya1083?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore All Projects" />   \</a> \</p>
+### 🤖 Machine Learning & AI
+- **VeriFrame – AI-Powered Deepfake Detection System (CNN, FFT & DWT):** [View Project](https://github.com/Shreya1083/Robust-Deepfake-Detection-Using-Frequency-Domain-Analysis-to-Enhance-Public-Safety)
+- **Weatherly – Weather Forecasting Web Application:** [View Repositories](https://github.com/Shreya1083?tab=repositories)
+- **Vision AI – Computer Vision Project:** [View Repositories](https://github.com/Shreya1083?tab=repositories)
+
+### 💻 Software Development
+- **DayFlow – HR Management System:** [View Project](https://github.com/Shreya1083/OdooHackathon)
+- **Student Attendance and Notification System:** [Add Repository Link]
+- **TEDx Siddaganga – Event Website:** [View Repositories](https://github.com/Shreya1083?tab=repositories)
+- **TravelMate AI – Travel Planning Application:** [View Repositories](https://github.com/Shreya1083?tab=repositories)
+
+### 🖥️ Computer Architecture
+- **LLM-CacheLab – Cache Optimization and Performance Analysis:** [View Project](https://github.com/skapiljain/LLM-CacheLab)
+
+---
+
+<p align="center">
+  <a href="https://github.com/Shreya1083?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Projects" />
+  </a>
+</p>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=shreya1083&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=shreya1083\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shreya1083&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=shreya1083\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" /> \</p>
-
----
-
-## 🔥 Contribution Streak
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=shreya1083&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shreya1083\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
-\</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Shreya1083&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreya1083&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</p>
 
 ---
 
 ## 📈 Contribution Activity Graph
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=shreya1083&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=shreya1083\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Contribution Activity Graph" />
-\</p>
-
-
----
-
-## 🏆 GitHub Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shreya1083&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Shreya1083&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
 </p>
+
 ---
 
 ## 💻 Contribution Overview
@@ -107,25 +117,16 @@ A collaborative HR management project focused on simplifying employee management
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/shreya-itagi">
+  <a href="https://www.linkedin.com/in/shreya-itagi-561b93341/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/shrey.1083">
+  <a href="https://instagram.com/shrey.1083" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://leetcode.com/shrey_i">
+  <a href="https://leetcode.com/shrey_i" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
-  <a href="https://github.com/shreya1083">
+  <a href="https://github.com/Shreya1083" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
----
-
-\<p align="center">
-&#x20; \<i>"Consistency is the key to turning ideas into reality."\</i>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-\</p>
