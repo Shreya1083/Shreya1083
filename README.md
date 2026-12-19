@@ -1,11 +1,10 @@
 # 👋 Hi, I'm Shreya Itagi
 
-\<h3 align="center">Computer Science Engineering Student | Aspiring Software Developer\</h3>
+< h3 align="center">Computer Science Engineering Student | Aspiring Software Developer</ h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Exploring+AI+%26+Machine+Learning;Building+Projects+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Exploring+AI+%26+Machine+Learning;Building+Projects+and+Learning+Every+Day)" alt="Typing SVG" />
-\</p>
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Exploring+AI+%26+Machine+Learning;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
+</p>
 \<p align="center">
 &#x20; \<img src="[https://komarev.com/ghpvc/?username=shreya1083&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=shreya1083\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
 &#x20; \<img src="[https://img.shields.io/github/followers/shreya1083?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/shreya1083?label=Followers\&style=flat\&color=blue)" alt="GitHub Followers" />
