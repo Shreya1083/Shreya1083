@@ -25,11 +25,11 @@
 
 ---
 
-## 🛠️ Languages & Technologies
+ ## 🛠️ Languages & Technologies
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,docker,jenkins,fastapi,opencv,pytorch&perline=7](https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,docker,jenkins,fastapi,opencv,pytorch\&perline=7)" alt="Technology Stack" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,docker,jenkins,fastapi,opencv,pytorch&perline=7" alt="Languages and Technologies" />
+</p>
 
 ---
 
@@ -60,44 +60,66 @@ A collaborative HR management project focused on simplifying employee management
 - Frontend and Backend Integration
 - Database Management
 
-\<p align="center">   \<a href="[https://github.com/Shreya1083?tab=repositories](https://github.com/Shreya1083?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="All Projects" />   \</a> \</p>
+## 🚀 Explore All Projects
+
+\<p align="center">   \<a href="[https://github.com/Shreya1083?tab=repositories](https://github.com/Shreya1083?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore All Projects" />   \</a> \</p>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=shreya1083&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=shreya1083\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shreya1083&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=shreya1083\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" /> \</p>
+\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=shreya1083&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=shreya1083\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shreya1083&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=shreya1083\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" /> \</p>
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=shreya1083&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shreya1083\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=shreya1083&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shreya1083\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
 
 ---
 
 ## 📈 Contribution Activity Graph
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=shreya1083&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=shreya1083\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Contribution Activity Graph" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=shreya1083&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=shreya1083\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Contribution Activity Graph" />
+\</p>
+
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=shreya1083&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1](https://github-profile-trophy.vercel.app/?username=shreya1083\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&row=1)" alt="GitHub Trophies" /> \</p>
-
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shreya1083&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies" />
+</p>
 ---
 
 ## 💻 Contribution Overview
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=shreya1083&show=reviews,prs_merged,prs_merged_percentage&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=shreya1083\&show=reviews,prs_merged,prs_merged_percentage\&theme=tokyonight\&hide_border=true)" alt="Contribution Overview" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shreya1083&show=reviews,prs_merged,prs_merged_percentage&theme=tokyonight&hide_border=true" alt="Contribution Overview" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://linkedin.com/in/shreya-itagi](https://linkedin.com/in/shreya-itagi)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://instagram.com/shrey.1083](https://instagram.com/shrey.1083)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />   \</a>   \<a href="[https://www.leetcode.com/shrey_i](https://www.leetcode.com/shrey_i)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode" />   \</a>   \<a href="[https://github.com/shreya1083](https://github.com/shreya1083)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
-
+<p align="center">
+  <a href="https://linkedin.com/in/shreya-itagi">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/shrey.1083">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://leetcode.com/shrey_i">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://github.com/shreya1083">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 ---
 
 \<p align="center">
